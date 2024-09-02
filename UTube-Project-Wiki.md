@@ -1,4 +1,3 @@
-### UTube Project Wiki
 # Table of Contents
 1. [Project Overview](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#project-overview)
 2. [Architecture Overview](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#architecture-overview)
