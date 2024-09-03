@@ -1,4 +1,4 @@
-Welcome to the task4_UTube wiki!
+Welcome to the UTube wiki!
 # Table of Contents
 1. [Project Overview](https://github.com/Yedpel/task4_UTube/wiki/1.-Project-Overview)
 2. [Architecture Overview](https://github.com/Yedpel/task4_UTube/wiki/2.-Architecture-Overview)
