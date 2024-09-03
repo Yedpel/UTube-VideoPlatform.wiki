@@ -8,8 +8,9 @@
     * [Running the React Web App](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#running-the-react-web-app)
     * [Running the Android App](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#running-the-android-app)
 4. [Features and Functionality](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#features-and-functionality)
-6. [Testing and Debugging](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#testing-and-debugging)
-6. [Screenshots](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#screenshots)
-7. [Troubleshooting](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#troubleshooting)
-8. [Contribution Guidelines](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#contribution-guidelines)
-9. [License](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#license)
+5. [Web app experience]
+6. [Android app experience]
+7. [Testing and Debugging](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#testing-and-debugging)
+8. [Troubleshooting](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#troubleshooting)
+9. [Contribution Guidelines](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#contribution-guidelines)
+10. [License](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#license)
