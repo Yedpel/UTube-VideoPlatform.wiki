@@ -1,7 +1,7 @@
 Welcome to the task4_UTube wiki!
 # Table of Contents
 1. [Project Overview](https://github.com/Yedpel/task4_UTube/wiki/Project Overview/_edit#project-overview)
-2. [Architecture Overview](https://github.com/Yedpel/task4_UTube/wiki/Architecture Overview/_edit#architecture-overview)
+2. [Architecture Overview](https://github.com/Yedpel/task4_UTube/wiki/home/_edit#architecture-overview)
 3. [Setup and Installation](https://github.com/Yedpel/task4_UTube/wiki/Setup and Installation/_edit#setup-and-installation)
     * [Cloning the Repositories](https://github.com/Yedpel/task4_UTube/wiki/)
     * [Setting Up the C++ Server](https://github.com/Yedpel/task4_UTube/wiki)
