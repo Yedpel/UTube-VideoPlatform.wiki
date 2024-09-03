@@ -13,4 +13,3 @@ Welcome to the task4_UTube wiki!
 7. [Testing and Debugging](https://github.com/Yedpel/task4_UTube/wiki/7.-Testing-and-Debugging)
 8. [Troubleshooting](https://github.com/Yedpel/task4_UTube/wiki/8.-Troubleshooting)
 9. [Contribution Guidelines](https://github.com/Yedpel/task4_UTube/wiki/9.-Contribution-Guidelines)
-10. [License](https://github.com/Yedpel/task4_UTube/wiki/10.-License)
