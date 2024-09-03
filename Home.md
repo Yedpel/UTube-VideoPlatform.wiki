@@ -6,7 +6,6 @@ Welcome to the task4_UTube wiki!
     * [Cloning the Repositories](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#cloning-the-repositories)
     * [Setting Up the C++ Server](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#setting-up-the-c-server)
     * [Setting Up the Node.js Server](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#setting-up-the-nodejs-server)
-    * [Running the React Web App](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#running-the-react-web-app)
     * [Running the Android App](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#running-the-android-app)
 4. [Features and Functionality](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#features-and-functionality)
 5. [Web app experience](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#features-and-functionality)
