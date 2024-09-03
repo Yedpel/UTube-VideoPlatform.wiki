@@ -8,7 +8,7 @@
     * [Running the React Web App](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#running-the-react-web-app)
     * [Running the Android App](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#running-the-android-app)
 4. [Features and Functionality](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#features-and-functionality)
-5. [Testing and Debugging](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#testing-and-debugging)
+6. [Testing and Debugging](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#testing-and-debugging)
 6. [Screenshots](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#screenshots)
 7. [Troubleshooting](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#troubleshooting)
 8. [Contribution Guidelines](https://github.com/Yedpel/task4_UTube/wiki/Home/_edit#contribution-guidelines)
